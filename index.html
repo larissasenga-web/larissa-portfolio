@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Larissa's Portfolio</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">Larissa's Portfolio</a>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, my name is</h3>
+      <h1>Larissa O. Senga</h1>
+      <h3>and I'm <span class="multiple-text"></span></h3>
+      <p>I transform ideas into clean, interactive, and data-powered designs that connect people to insights through technology.</p>
+      <a href="#contact" class="btn" id="hireMeBtn">Hire Me</a>
+    </div>
+    <div class="home-img">
+      <img src="assets/hero_thumb.png" alt="Tech Illustration" />
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <h2 class="heading">About <span>Me</span></h2>
+    <div class="about-content">
+      <p>I'm a data analyst and front-end developer with 2+ years of experience transforming ideas into clean, interactive, and data-powered designs. I love building intuitive interfaces that connect data, design, and functionality — helping people see the story behind the numbers.</p>
+      <a href="assets/Larissa_Senga_Resume.pdf" target="_blank" download class="btn about-btn">Download Resume</a>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+    <div class="card-grid">
+      <div class="flip"><div class="flip-inner">
+        <div class="flip-front"><img src="assets/kpi_thumb.png" alt="Data Analytics" /><h3>Data Analytics</h3></div>
+        <div class="flip-back"><h3>Data Analytics</h3><p>Excel, SQL, Python (pandas), Tableau/Power BI, KPI tracking, data storytelling.</p></div>
+      </div></div>
+      <div class="flip"><div class="flip-inner">
+        <div class="flip-front"><img src="assets/hero_thumb.png" alt="Front-End" /><h3>Front-End Development</h3></div>
+        <div class="flip-back"><h3>Front-End Development</h3><p>HTML, CSS, JavaScript, responsive layouts, accessibility, animations.</p></div>
+      </div></div>
+      <div class="flip"><div class="flip-inner">
+        <div class="flip-front"><img src="assets/dove_thumb.png" alt="Databases" /><h3>Databases & KPIs</h3></div>
+        <div class="flip-back"><h3>Databases & KPIs</h3><p>SQL design, queries & joins, KPI modeling, automation with scripts.</p></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <h2 class="heading">My <span>Experience</span></h2>
+    <div class="timeline">
+      <div class="line"></div>
+      <div class="node left">
+        <div class="card">
+          <h3>Data Analyst Trainee — Bank of Africa</h3>
+          <span class="meta">05/2025 – Current</span>
+          <p>Analyzed OAS database, automated reporting and built Excel/Tableau dashboards across campaigns.</p>
+        </div>
+      </div>
+      <div class="node right">
+        <div class="card">
+          <h3>Web Coordinator — Millikin University</h3>
+          <span class="meta">01/2023 – 06/2024</span>
+          <p>Updated 30+ pages, improved navigation and accessibility, and built interactive event pages.</p>
+        </div>
+      </div>
+      <div class="node left">
+        <div class="card">
+          <h3>IT Technician — Decatur Public Schools</h3>
+          <span class="meta">01/2022 – 01/2023</span>
+          <p>Resolved Mac/iOS issues, managed inventory and audits, supported classroom tech operations.</p>
+        </div>
+      </div>
+      <div class="node right">
+        <div class="card">
+          <h3>Data Analyst (Consulting Project) — Dove Inc.</h3>
+          <span class="meta">07/2023 – 05/2024</span>
+          <p>Designed Tableau dashboards for large-scale DV datasets, enabling insight-driven actions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2 class="heading">Selected <span>Projects</span></h2>
+    <div class="proj-grid">
+      <div class="proj-card">
+        <img src="assets/kpi_thumb.png" alt="KPI Dashboard"/>
+        <h3>KPI Dashboard (Bank of Africa)</h3>
+        <p>Tableau-style dashboard of revenue, retention & operations KPIs with modern visuals.</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/kpi-dashboard/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/kpi-dashboard/source.html" target="_blank">Source</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <img src="assets/weather_thumb.png" alt="Weather App"/>
+        <h3>Weather App</h3>
+        <p>Live weather by city using Open‑Meteo API; responsive UI with icons and forecast.</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/weather-app/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/weather-app/source.html" target="_blank">Source</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <img src="assets/fruit_thumb.png" alt="Tropical Fruit"/>
+        <h3>Tropical Fruit Website</h3>
+        <p>Vibrant e‑commerce concept with filters and modern product cards.</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/tropical-fruit/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/tropical-fruit/" target="_blank">Source</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <img src="assets/dove_thumb.png" alt="Dove Inc Stats"/>
+        <h3>Dove Inc. Visualization</h3>
+        <p>Domestic-violence awareness dashboard with clean KPIs & trends (mock data).</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/dove-visualization/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/dove-visualization/source.html" target="_blank">Source</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <img src="assets/mbti_thumb.png" alt="Personality Test"/>
+        <h3>Personality Test App</h3>
+        <p>Mini quiz + MBTI input → generates work style, top roles & team tips.</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/personality-test/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/personality-test/source.html" target="_blank">Source</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <img src="assets/tic_thumb.png" alt="Tic Tac Toe"/>
+        <h3>Tic‑Tac‑Toe</h3>
+        <p>Classic game with win detection, reset, and scoreboard (localStorage).</p>
+        <div class="actions">
+          <a class="btn sm" href="projects/tic-tac-toe/index.html" target="_blank">View</a>
+          <a class="btn sm ghost" href="projects/tic-tac-toe/source.html" target="_blank">Source</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+    <div class="contact-panels">
+      <a class="panel" href="mailto:larissaoly@gmail.com"><i class='bx bx-envelope'></i><span>larissaoly@gmail.com</span></a>
+      <a class="panel" href="mailto:larissa.senga2000@gmail.com"><i class='bx bx-envelope'></i><span>larissa.senga2000@gmail.com</span></a>
+      <a class="panel" href="https://wa.me/12178489026" target="_blank"><i class='bx bxl-whatsapp'></i><span>+1-217-848-9026 (WhatsApp)</span></a>
+      <a class="panel" href="https://www.linkedin.com/in/larissa-senga-ab998a255" target="_blank"><i class='bx bxl-linkedin-square'></i><span>LinkedIn Profile</span></a>
+    </div>
+
+    <form id="contactForm" class="contact-form" action="https://formsubmit.co/larissa.senga2000@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="box">
+      <div class="row"><input name="name" type="text" placeholder="Your Name" required></div>
+      <div class="row"><input name="email" type="email" placeholder="Email" required></div>
+      <div class="row"><input name="subject" type="text" placeholder="Subject"></div>
+      <div class="row"><textarea name="message" rows="5" placeholder="Message" required></textarea></div>
+      <button class="btn" type="submit">Submit</button>
+    </form>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-box">
+        <p>Thanks for reaching out! I'll get back to you as soon as possible.</p>
+        <button id="closeModal" class="btn sm">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">© 2025 Larissa O. Senga | Designed with ❤️ and Logic.</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
